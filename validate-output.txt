@@ -1,6 +1,6 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : /var/lib/filex-langpacks/filex-lang-es/catalogue (filex 0.63.0+ec591c39) — 7810 strings (1632 of them the server's: emails, public pages, notifications)
+  catalogue : /home/coder/filex-lang-es/catalogue (filex 0.64.0) — 7810 strings (1632 of them the server's: emails, public pages, notifications)
   syntax    : built-in checker (vue-i18n parser not installed)
   pack      : filex-app.json (filex-app.json)
 
@@ -10,7 +10,7 @@ filex language pack validator
   15 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex Spanish pack — style check
-  catalogue    : catalogue (filex 0.63.0+ec591c39) — 7810 strings
+  catalogue    : catalogue (filex 0.64.0) — 7810 strings
                  admin 3980 (vue-i18n) · explorer 2430 (plain {name}) · 232 in both · server 1632 (mails, public pages, notifications)
   plurals      : one, other — 7 extra form key(s) beyond the catalogue
   pack         : translations/es.json  (7817 strings)
