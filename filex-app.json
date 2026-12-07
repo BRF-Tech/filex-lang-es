@@ -5874,6 +5874,8 @@
       "server.public.pin_wrong": "PIN incorrecto - vuelva a intentarlo.",
       "server.public.request_full": "Ya llegó todo lo que se solicitó",
       "server.public.served_by": "Ofrecido por {name}",
+      "server.public.shell_nojs": "Sin JavaScript, este enlace se abre como una página sencilla: {link}.",
+      "server.public.shell_nojs_link": "abrir la página sencilla",
       "server.public.signing_in": "Iniciando sesión…",
       "server.public.sso_done_body": "Ha iniciado sesión en filex. Puede cerrar esta ventana.",
       "server.public.sso_done_title": "Sesión iniciada",
