@@ -228,6 +228,8 @@ const IDENTICAL_OK = new Set([
   'pendingOps.duration.minutes', // {n} min
   'opc.rate', // {size}/s
   'pendingOps.rate', // {size}/s
+  // the label of the colour picker's hex field (v0.66.0): HEX names the notation in every language
+  'conn.form.lookHex', // HEX
 ]);
 function identicalAllowed(key, en) {
   if (IDENTICAL_OK.has(key)) return true;
