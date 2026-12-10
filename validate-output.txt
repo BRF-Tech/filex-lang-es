@@ -1,20 +1,20 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : /var/lib/filex-langpacks/filex-lang-es/catalogue (filex 0.67.0+2af4a43b) — 7878 strings (1666 of them the server's: emails, public pages, notifications)
-  syntax    : built-in checker (vue-i18n parser not installed)
+  catalogue : G:\filex-lang-es\catalogue (filex 0.67.0+cc2263ff) — 7881 strings (1668 of them the server's: emails, public pages, notifications)
+  syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
-[es] 100% translated — 7878 of 7878 strings; the other 0 show in English
+[es] 100% translated — 7881 of 7881 strings; the other 0 show in English
   195 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   15 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex Spanish pack — style check
-  catalogue    : catalogue (filex 0.67.0+2af4a43b) — 7878 strings
-                 admin 3997 (vue-i18n) · explorer 2447 (plain {name}) · 232 in both · server 1666 (mails, public pages, notifications)
+  catalogue    : catalogue (filex 0.67.0+cc2263ff) — 7881 strings
+                 admin 3998 (vue-i18n) · explorer 2447 (plain {name}) · 232 in both · server 1668 (mails, public pages, notifications)
   plurals      : one, other — 7 extra form key(s) beyond the catalogue
-  pack         : translations/es.json  (7885 strings)
-  syntax check : built-in checker (vue-i18n parser not installed — `npm install`, or pass --src)
+  pack         : translations\es.json  (7888 strings)
+  syntax check : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
 
 Errors  : 0 (none)
 Warnings: 0 (none)
