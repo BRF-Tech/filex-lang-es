@@ -1,7 +1,7 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : G:\filex-lang-es\catalogue (filex 0.68.0+a55dbbcf) — 7884 strings (1668 of them the server's: emails, public pages, notifications)
-  syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
+  catalogue : /home/coder/filex-lang-es/catalogue (filex 0.68.1) — 7884 strings (1668 of them the server's: emails, public pages, notifications)
+  syntax    : built-in checker (vue-i18n parser not installed)
   pack      : filex-app.json (filex-app.json)
 
 [es] 100% translated — 7884 of 7884 strings; the other 0 show in English
@@ -10,11 +10,11 @@ filex language pack validator
   15 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex Spanish pack — style check
-  catalogue    : catalogue (filex 0.68.0+a55dbbcf) — 7884 strings
+  catalogue    : catalogue (filex 0.68.1) — 7884 strings
                  admin 3998 (vue-i18n) · explorer 2450 (plain {name}) · 232 in both · server 1668 (mails, public pages, notifications)
   plurals      : one, other — 7 extra form key(s) beyond the catalogue
-  pack         : translations\es.json  (7891 strings)
-  syntax check : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
+  pack         : translations/es.json  (7891 strings)
+  syntax check : built-in checker (vue-i18n parser not installed — `npm install`, or pass --src)
 
 Errors  : 0 (none)
 Warnings: 0 (none)
