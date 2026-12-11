@@ -104,7 +104,7 @@
       "access.ui.not_shared_with_anyone_yet": "Todavía no se ha compartido con nadie.",
       "access.ui.other_links": "Otros enlaces",
       "access.ui.people_with_access": "Quién tiene acceso",
-      "access.ui.pin_once_hint": "Este PIN se muestra una sola vez. Guárdelo ahora: no se podrá volver a mostrar.",
+      "access.ui.pin_once_hint": "Este cuadro de diálogo muestra el PIN una sola vez. Guárdelo ahora.",
       "access.ui.protect_with_a_pin": "Proteger con PIN",
       "access.ui.rbac_off_here": "El control de acceso por elemento está desactivado en este almacenamiento: todos lo abren según su rol, así que las personas agregadas aquí no cambiarían nada. Actívelo en el panel de administración, en Almacenamientos (este almacenamiento → Control de acceso por elemento).",
       "access.ui.recipient_lang": "Idioma del destinatario",
