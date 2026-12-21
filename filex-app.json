@@ -7373,6 +7373,7 @@
       "tools.thumbs.reason.failed": "No se pudo generar",
       "tools.thumbs.reason.fell_back": "Generada por {generator} después de que {first} no pudiera",
       "tools.thumbs.reason.no_engine": "Ningún motor puede generar este tipo de archivo",
+      "tools.thumbs.reason.no_glyphs": "Texto en un sistema de escritura que la fuente de las miniaturas no puede representar (chino, japonés, coreano, árabe, …)",
       "tools.thumbs.reason.no_handler": "Todos los gestores de este tipo están desactivados (Aplicaciones predeterminadas)",
       "tools.thumbs.reason.no_tool.audio": "FFmpeg no está instalado",
       "tools.thumbs.reason.no_tool.heic_codec": "El decodificador HEVC de libheif no está instalado (libheif-plugin-libde265)",
