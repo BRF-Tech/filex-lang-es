@@ -1,21 +1,21 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : /home/coder/filex-lang-es/catalogue (filex 0.73.2) — 8055 strings (1730 of them the server's: emails, public pages, notifications)
-  syntax    : built-in checker (vue-i18n parser not installed)
+  catalogue : G:\filex-lang-es\catalogue (filex 0.73.3+b748639d) — 8105 strings (1743 of them the server's: emails, public pages, notifications)
+  syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
-[es] 100% translated — 8055 of 8055 strings; the other 0 show in English
+[es] 100% translated — 8105 of 8105 strings; the other 0 show in English
   203 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   15 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex Spanish pack — style check
-  catalogue    : catalogue (filex 0.73.2) — 8055 strings
-                 admin 4083 (vue-i18n) · explorer 2474 (plain {name}) · 232 in both · server 1730 (mails, public pages, notifications)
+  catalogue    : catalogue (filex 0.73.3+b748639d) — 8105 strings
+                 admin 4120 (vue-i18n) · explorer 2474 (plain {name}) · 232 in both · server 1743 (mails, public pages, notifications)
   plurals      : one, other — 7 extra form key(s) beyond the catalogue
-  pack         : translations/es.json  (8062 strings)
-  syntax check : built-in checker (vue-i18n parser not installed — `npm install`, or pass --src)
+  pack         : translations\es.json  (8112 strings)
+  syntax check : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
 
 Errors  : 0 (none)
 Warnings: 1 (GLOSSARY=1)
-Consistency: 75 short English labels translated more than one way (see below)
+Consistency: 77 short English labels translated more than one way (see below)
