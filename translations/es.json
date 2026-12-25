@@ -5442,6 +5442,7 @@
   "server.error.reserved_any": "Este nombre está reservado para el uso interno de filex. Elija otro nombre.",
   "server.error.reserved_name": "“{name}” está reservado para el uso interno de filex. Elija otro nombre.",
   "server.error.restarted": "El servidor se reinició antes de que terminara esta operación. Vuelva a iniciarla.",
+  "server.error.restarted_partly": "El servidor se detuvo antes de escribir todos los resultados. Estos ya están escritos: {files}. Si vuelve a iniciar la operación, se escribirán por segunda vez.",
   "server.error.root_link": "Un almacenamiento completo no se comparte mediante un enlace. En su lugar, déselo a personas o grupos (Acceso del almacenamiento), o comparta una carpeta que esté dentro.",
   "server.error.root_not_input": "No se puede entregar un almacenamiento entero a una aplicación: elija archivos o carpetas dentro de él.",
   "server.error.route_base_taken": "Esta dirección ya está asignada a una aplicación.",
