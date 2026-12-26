@@ -247,6 +247,29 @@ Auth0, Authentik, Bleve, Vue, React, Go, cron, webhook, token, endpoint, bucket,
 | menu hint (the short line under each menu item, v0.51.0) | - | at most two lines in the menu's 232 px column: a noun phrase (*Cuentas y sus roles*) or an usted imperative (*Busque un archivo y abra sus versiones*), never an infinitive |
 | Save as (an app saves a file to a place the reader picks, v0.51.0) | guardar en | picker title "Save to" → *Guardar en*, as the drafts column; "Save here" → *Guardar aquí*; "{app}: save “{name}” to" → *{app}: guardar “{name}” en* |
 | saved beside (ONLYOFFICE's save in another format, v0.51.0) | guardado junto al original | an edit → *edición*: "Your edit was saved as {saved}" → *Su edición se guardó como {saved}*; audit *guardado junto al original, en otro formato (ONLYOFFICE)* / *guardado no escrito (ONLYOFFICE)*; "spreadsheet editor" → *editor de hojas de cálculo*; ONLYOFFICE's own File menu → *Archivo* |
+| search by meaning / AI search (v0.75.0) | búsqueda por significado / búsqueda con IA | the choice in "Look in" → *Por significado*; "tag suggestions" → *sugerencias de etiquetas*; "embedding model" → *modelo de embeddings*; index (verb) → *indexar* |
+| keep (a folder on this computer or phone, v0.75.0) | mantener | "Keep on phone" → *Mantener en el teléfono*; "kept folder" → *carpeta mantenida en el teléfono*; "Save offline" → *Guardar sin conexión*; "Offline files" → *Archivos sin conexión*; of two versions or files "keep both" stays *conservar* |
+| Files On-Demand (v0.75.0) | Archivos a petición | Windows' own name; "File Explorer" → *Explorador de archivos*, its menu entries as Spanish Windows writes them (*Mantener siempre en este dispositivo*, *Liberar espacio*, *Mostrar más opciones*) |
+| tray (of the operating system, v0.75.0) | bandeja del sistema | the operations tray stays *bandeja de operaciones* |
+| app settings (desktop app, v0.75.0) | configuración de la aplicación | beside *Configuración de usuario* |
+| reconnect (an account, v0.75.0) | volver a conectar | |
+| this computer's / this phone's sign-in (what is stored, v0.75.0) | la sesión de este equipo / de este teléfono | "no longer accepts" → *ya no acepta*; "signed out" → *sesión cerrada* |
+| one's edit / saved beside (v0.75.0) | su edición / junto a | as the v0.51.0 row |
+| Document Server on {server} (v0.75.0) | Document Server | kept in the desktop app, where it names the server's product |
+| portable copy / build (v0.75.0) | copia portátil / compilación | |
+| keyring / keystore (v0.75.0) | llavero / almacén de claves | |
+| passkey (v0.75.0) | llave de acceso | not *clave de acceso*, the S3 access key |
+| picture (taken with the camera) / photo (v0.75.0) | foto | "Take picture" → *Tomar foto*; "camera roll" → *carrete*; the profile picture and an image file stay *imagen* |
+| back up / backup (v0.75.0) | hacer copia de seguridad / copia de seguridad | short buttons: *Hacer copia ahora*, *Hacer copia solo con Wi-Fi* |
+| something "needs you" (phone notifications, v0.75.0) | requiere su atención | |
+| Files app / Nearby devices (v0.75.0) | aplicación Archivos / Dispositivos cercanos | the phone's own names; iPhone: *Explorar*, *Fototeca* |
+| import (from another cloud, v0.75.0) | importación / importar | columns "From" / "To" → *Origen* / *Destino*; "app password" → *contraseña de aplicación*; "skipped" → *omitido*; "bring" → *traer* |
+| bulk rename (v0.75.0) | cambiar el nombre de varios elementos | "Rename all…" → *Cambiar todos los nombres…*; counts and row notes may use *renombrado* |
+| damaged file / damaged file check (v0.75.0) | archivo dañado / comprobación de archivos dañados | |
+| files without an entry (in the trash, v0.75.0) | archivos sin entrada | "Put into a folder" → *Colocar en una carpeta*; "left out" → *excluido* |
+| confirm (an email address, v0.75.0) | confirmar | "Address to confirm" → *Dirección por confirmar*; "turn down" → *rechazar* |
+| bind (of an account to a sign-in identity, v0.75.0) | vínculo | "Sign-in identity" → *Identidad de inicio de sesión*; "sign-in proxy" → *proxy de inicio de sesión* |
+| paired app (v0.75.0) | aplicación vinculada | a folder paired for sync → *emparejada*, as *emparejamiento* |
 
 **v0.49.0 (roles and permissions) — notes:**
 
