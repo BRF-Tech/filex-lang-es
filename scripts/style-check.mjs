@@ -72,11 +72,14 @@ const coreEn = {};
 // permission names — is written with the explorer's plain grammar ({name}
 // replaced verbatim, no vue-i18n literals), so it is checked as core. Left out
 // of this list, all 237 of its keys reported UNKNOWN on a clean pack and a
-// MISSING one would never have been caught (v0.43.0 sync).
+// MISSING one would never have been caught (v0.43.0 sync). `desktop` and
+// `mobile` - the desktop and the phone app's own strings (v0.75.0) - use the
+// same plain grammar.
+const PLAIN_TABLES = new Set(['explorer', 'both', 'server', 'desktop', 'mobile']);
 for (const [k, v] of Object.entries(catEn)) {
   const table = catCx.keys?.[k]?.in;
   if (table === 'admin' || table === 'both') webEn[k] = v;
-  if (table === 'explorer' || table === 'both' || table === 'server') coreEn[k] = v;
+  if (PLAIN_TABLES.has(table)) coreEn[k] = v;
   if (!table) die(`catalogue context has no table for ${k}`);
 }
 const LANG = 'es';
@@ -86,7 +89,7 @@ function pluralBase(key) {
   const f = formOf(key);
   if (!f || !(f.base in catEn) || !catCx.keys?.[f.base]?.plural) return null;
   const table = catCx.keys[f.base].in;
-  if (table !== 'explorer' && table !== 'both' && table !== 'server') return null;
+  if (!PLAIN_TABLES.has(table)) return null;
   return f;
 }
 
@@ -228,6 +231,7 @@ const IDENTICAL_OK = new Set([
   'pendingOps.duration.minutes', // {n} min
   'opc.rate', // {size}/s
   'pendingOps.rate', // {size}/s
+  'desktop.window.set.limit_mb', // {n} MB/s (v0.75.0)
   // the label of the colour picker's hex field (v0.66.0): HEX names the notation in every language
   'conn.form.lookHex', // HEX
 ]);
@@ -419,7 +423,7 @@ const srvKeys = Object.keys(catEn).filter((k) => catCx.keys?.[k]?.in === 'server
 const coreKeys = Object.keys(coreEn).length - srvKeys;
 console.log(`filex Spanish pack — style check`);
 console.log(`  catalogue    : ${path.relative(process.cwd(), CAT) || CAT} (filex ${catCx.filex ?? '?'}) — ${Object.keys(catEn).length} strings`);
-console.log(`                 admin ${webKeys} (vue-i18n) · explorer ${coreKeys} (plain {name}) · ${collisions.length} in both · server ${srvKeys} (mails, public pages, notifications)`);
+console.log(`                 admin ${webKeys} (vue-i18n) · explorer, desktop and phone apps ${coreKeys} (plain {name}) · ${collisions.length} in both · server ${srvKeys} (mails, public pages, notifications)`);
 console.log(`  plurals      : ${CATS.join(', ')} — ${expected.size - Object.keys(catEn).length} extra form key(s) beyond the catalogue`);
 console.log(`  pack         : ${path.relative(process.cwd(), FILE) || FILE}  (${packKeys.length} strings)`);
 console.log(`  syntax check : ${parserNote}`);
