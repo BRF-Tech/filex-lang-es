@@ -17,5 +17,5 @@ filex Spanish pack — style check
   syntax check : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
 
 Errors  : 0 (none)
-Warnings: 1 (GLOSSARY=1)
+Warnings: 0 (none)
 Consistency: 86 short English labels translated more than one way (see below)
