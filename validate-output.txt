@@ -1,16 +1,16 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : G:\filex-lang-es\catalogue (filex 0.74.3+8aeb61c7) — 9232 strings (1914 of them the server's: emails, public pages, notifications)
+  catalogue : G:\filex-lang-es\catalogue (filex 0.74.3+ad3e501f) — 9232 strings (1914 of them the server's: emails, public pages, notifications)
   syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
 [es] 100% translated — 9232 of 9232 strings; the other 0 show in English
   207 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
-  plural categories: one, other — explorer/server keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
+  plural categories: one, other — explorer/server/mobile/desktop keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   25 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex Spanish pack — style check
-  catalogue    : catalogue (filex 0.74.3+8aeb61c7) — 9232 strings
+  catalogue    : catalogue (filex 0.74.3+ad3e501f) — 9232 strings
                  admin 4269 (vue-i18n) · explorer, desktop and phone apps 3282 (plain {name}) · 233 in both · server 1914 (mails, public pages, notifications)
   plurals      : one, other — 10 extra form key(s) beyond the catalogue
   pack         : translations\es.json  (9242 strings)
@@ -18,4 +18,4 @@ filex Spanish pack — style check
 
 Errors  : 0 (none)
 Warnings: 0 (none)
-Consistency: 86 short English labels translated more than one way (see below)
+Consistency: 85 short English labels translated more than one way (see below)
