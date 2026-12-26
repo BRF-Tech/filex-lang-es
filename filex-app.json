@@ -1658,7 +1658,7 @@
       "conn.guide.webdav.mac.s1": "En el Finder, elija Ir → Conectarse al servidor… (⌘K).",
       "conn.guide.webdav.mac.s2": "Escriba {url} y conéctese.",
       "conn.guide.webdav.mac.s3": "Autentíquese con el nombre de usuario y la contraseña de arriba.",
-      "conn.guide.webdav.note.delete": "Una eliminación por WebDAV es definitiva. La interfaz web mueve los archivos a la papelera de filex; una eliminación desde un cliente quita el objeto directamente del almacenamiento subyacente.",
+      "conn.guide.webdav.note.delete": "Una eliminación va a la papelera de filex, como en cualquier otro lugar, y se puede recuperar hasta que la política de retención la purgue.",
       "conn.guide.webdav.note.http": "Este servidor es accesible por http:// simple. Windows se negará a enviar sus credenciales, y cualquier otro cliente enviará su contraseña sin cifrar. Ponga filex detrás de TLS antes de montarlo.",
       "conn.guide.webdav.note.locks": "Los bloqueos viven en la memoria del servidor: no sobreviven a un reinicio y no se comparten entre réplicas. Existen para satisfacer a Windows y Office, no para arbitrar ediciones simultáneas.",
       "conn.guide.webdav.note.permissions": "Ve exactamente lo mismo que en la interfaz web. La raíz lista solo los almacenamientos que puede abrir, y una ruta fuera de sus permisos responde 404 en lugar de 403, así que el árbol nunca revela lo que existe.",
