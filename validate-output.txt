@@ -7,16 +7,15 @@ filex language pack validator
 [es] 100% translated — 9232 of 9232 strings; the other 0 show in English
   207 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
-  24 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
-  errors: 0 (none) · warnings: 1 (UNKNOWN=1)
-  warn  UNKNOWN     desktop.window.ow.apps_sub_build_one: not in this catalogue — a typo, or a string filex no longer has; it is ignored
+  25 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
+  errors: 0 (none) · warnings: 0 (none)
 filex Spanish pack — style check
   catalogue    : catalogue (filex 0.74.3+8aeb61c7) — 9232 strings
                  admin 4269 (vue-i18n) · explorer, desktop and phone apps 3282 (plain {name}) · 233 in both · server 1914 (mails, public pages, notifications)
-  plurals      : one, other — 11 extra form key(s) beyond the catalogue
-  pack         : translations\es.json  (9243 strings)
+  plurals      : one, other — 10 extra form key(s) beyond the catalogue
+  pack         : translations\es.json  (9242 strings)
   syntax check : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
 
 Errors  : 0 (none)
-Warnings: 5 (GLOSSARY=1 REGISTER=3 PERIOD=1)
-Consistency: 88 short English labels translated more than one way (see below)
+Warnings: 1 (GLOSSARY=1)
+Consistency: 86 short English labels translated more than one way (see below)
