@@ -18,4 +18,4 @@ filex Spanish pack — style check
 
 Errors  : 0 (none)
 Warnings: 1 (REGISTER=1)
-Consistency: 96 short English labels translated more than one way (see below)
+Consistency: 94 short English labels translated more than one way (see below)
