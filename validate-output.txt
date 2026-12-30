@@ -1,21 +1,21 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : /home/coder/filex-lang-es/catalogue (filex 0.76.0) — 10072 strings (2126 of them the server's: emails, public pages, notifications)
-  syntax    : built-in checker (vue-i18n parser not installed)
+  catalogue : G:\filex-lang-es\catalogue (filex 0.76.1) — 10088 strings (2130 of them the server's: emails, public pages, notifications)
+  syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
-[es] 100% translated — 10072 of 10072 strings; the other 0 show in English
-  211 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
+[es] 100% translated — 10088 of 10088 strings; the other 0 show in English
+  209 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server/mobile/desktop keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   28 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex Spanish pack — style check
-  catalogue    : catalogue (filex 0.76.0) — 10072 strings
-                 admin 4566 (vue-i18n) · explorer, desktop and phone apps 3617 (plain {name}) · 237 in both · server 2126 (mails, public pages, notifications)
+  catalogue    : catalogue (filex 0.76.1) — 10088 strings
+                 admin 4578 (vue-i18n) · explorer, desktop and phone apps 3617 (plain {name}) · 237 in both · server 2130 (mails, public pages, notifications)
   plurals      : one, other — 18 extra form key(s) beyond the catalogue
-  pack         : translations/es.json  (10090 strings)
-  syntax check : built-in checker (vue-i18n parser not installed — `npm install`, or pass --src)
+  pack         : translations\es.json  (10106 strings)
+  syntax check : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
 
 Errors  : 0 (none)
-Warnings: 1 (REGISTER=1)
-Consistency: 94 short English labels translated more than one way (see below)
+Warnings: 2 (GLOSSARY=1 REGISTER=1)
+Consistency: 92 short English labels translated more than one way (see below)
