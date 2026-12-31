@@ -1,19 +1,19 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : G:\filex-lang-es\catalogue (filex 0.76.1) — 10088 strings (2130 of them the server's: emails, public pages, notifications)
+  catalogue : G:\filex-lang-es\catalogue (filex 0.76.1+000226db) — 10102 strings (2139 of them the server's: emails, public pages, notifications)
   syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
-[es] 100% translated — 10088 of 10088 strings; the other 0 show in English
+[es] 100% translated — 10102 of 10102 strings; the other 0 show in English
   209 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server/mobile/desktop keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   28 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
 filex Spanish pack — style check
-  catalogue    : catalogue (filex 0.76.1) — 10088 strings
-                 admin 4578 (vue-i18n) · explorer, desktop and phone apps 3617 (plain {name}) · 237 in both · server 2130 (mails, public pages, notifications)
+  catalogue    : catalogue (filex 0.76.1+000226db) — 10102 strings
+                 admin 4580 (vue-i18n) · explorer, desktop and phone apps 3620 (plain {name}) · 237 in both · server 2139 (mails, public pages, notifications)
   plurals      : one, other — 18 extra form key(s) beyond the catalogue
-  pack         : translations\es.json  (10106 strings)
+  pack         : translations\es.json  (10120 strings)
   syntax check : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
 
 Errors  : 0 (none)
